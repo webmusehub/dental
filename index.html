@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" id="meta-robots" />
+  <title id="meta-title">Pearl Dental &amp; Smile Care | Modern Dental Clinic in Hubballi</title>
+  <meta name="description" id="meta-description" content="Experience personalized dental care with modern technology and compassionate treatment at Pearl Dental &amp; Smile Care in Hubballi, Karnataka." />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" id="og-title" content="Pearl Dental &amp; Smile Care | Hubballi" />
+  <meta property="og:description" id="og-description" content="Personalized dental care, modern equipment, and patient-focused dentistry in Hubballi." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured Data (Populated safely via config.js) -->
+  <script type="application/ld+json" id="clinic-schema"></script>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <svg class="preloader-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="tooth-path" d="M32 10C23.5 10 17 15.5 17 23.5C17 29.5 19.5 34 21 41.5C22.2 47.5 23.5 54 27 54C30 54 30.5 44 32 44C33.5 44 34 54 37 54C40.5 54 41.8 47.5 43 41.5C44.5 34 47 29.5 47 23.5C47 15.5 40.5 10 32 10Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="sparkle-path" d="M48 12L49.5 15.5L53 17L49.5 18.5L48 22L46.5 18.5L43 17L46.5 15.5L48 12Z" fill="currentColor"/>
+      </svg>
+      <span class="preloader-text" data-config="clinicName">Pearl Dental &amp; Smile Care</span>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphism Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Home">
+        <div class="logo-mark">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="12" fill="currentColor" fill-opacity="0.1"/>
+            <path d="M20 8C14.5 8 10.5 11.6 10.5 16.8C10.5 20.6 12.1 23.5 13 28.3C13.8 32.1 14.6 35 16.8 35C18.7 35 19.1 29 20 29C20.9 29 21.3 35 23.2 35C25.4 35 26.2 32.1 27 28.3C27.9 23.5 29.5 20.6 29.5 16.8C29.5 11.6 25.5 8 20 8Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-title" data-config="clinicName">Pearl Dental &amp; Smile Care</span>
+          <span class="logo-subtitle" data-config="city">Hubballi, Karnataka</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#treatments" class="nav-link">Treatments</a>
+        <a href="#dentist" class="nav-link">Our Dentist</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#appointment" class="btn btn-primary magnetic-btn">
+          <span>Book Appointment</span>
+          <i data-lucide="arrow-up-right" class="icon-sm"></i>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="mobile-nav-content">
+      <nav class="mobile-nav-links">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About the Clinic</a>
+        <a href="#treatments" class="mobile-nav-link">Dental Treatments</a>
+        <a href="#dentist" class="mobile-nav-link">Our Dentist</a>
+        <a href="#gallery" class="mobile-nav-link">Clinic Gallery</a>
+        <a href="#faq" class="mobile-nav-link">FAQs</a>
+        <a href="#contact" class="mobile-nav-link">Contact &amp; Location</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <a href="#appointment" class="btn btn-primary btn-full mobile-drawer-cta">Book an Appointment</a>
+        <a href="tel:+919845000000" data-config-href="phoneHref" class="mobile-call-link">
+          <i data-lucide="phone" class="icon-sm"></i>
+          <span data-config="phoneDisplay">+91 98450 00000</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- B. HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="hero-ambient-bg" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="cursor-spotlight" id="heroSpotlight"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="line-mask"><span class="line-inner">Your Smile.</span></span>
+            <span class="line-mask"><span class="line-inner text-accent">Our Expertise.</span></span>
+          </h1>
+
+          <p class="hero-subtitle reveal-hero">
+            Experience personalized dental care with modern technology, compassionate treatment and a commitment to healthier smiles.
+          </p>
+
+          <div class="hero-cta-group reveal-hero">
+            <a href="#appointment" class="btn btn-primary btn-lg magnetic-btn ripple-btn">
+              <span>Book Appointment</span>
+              <i data-lucide="calendar-check" class="icon-sm"></i>
+            </a>
+            <a href="#treatments" class="btn btn-secondary btn-lg ripple-btn">
+              <span>Explore Treatments</span>
+            </a>
+          </div>
+
+          <div class="hero-micro-meta reveal-hero">
+            <div class="meta-item">
+              <i data-lucide="shield-check" class="icon-teal"></i>
+              <span>Strict Sterilization Protocols</span>
+            </div>
+            <div class="meta-item">
+              <i data-lucide="clock" class="icon-teal"></i>
+              <span data-config="shortStatus">Open Today • 10:00 AM – 8:30 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Decorative Animated Dental SVG -->
+          <svg class="floating-dental-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="60" cy="60" r="56" stroke="currentColor" stroke-opacity="0.14" stroke-dasharray="4 6"/>
+            <path d="M60 28C47 28 38 36 38 48C38 56 41.5 63 43.5 74C45 82 47 90 52 90C56.5 90 57.5 76 60 76C62.5 76 63.5 90 68 90C73 90 75 82 76.5 74C78.5 63 82 56 82 48C82 36 73 28 60 28Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+
+          <div class="hero-image-frame clip-reveal" data-parallax="0.06">
+            <img
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85"
+              data-config-src="images.heroMain"
+              alt="Modern dental treatment suite at Pearl Dental & Smile Care"
+              class="hero-img"
+              fetchpriority="high"
+            />
+          </div>
+
+          <!-- Floating Appointment Availability Card -->
+          <div class="floating-card glass-card" data-parallax="-0.08">
+            <div class="floating-card-icon">
+              <i data-lucide="calendar-clock"></i>
+            </div>
+            <div class="floating-card-body">
+              <span class="floating-label">Appointment Desk</span>
+              <strong class="floating-title">Same-Week Consultations</strong>
+              <span class="floating-sub">Instant WhatsApp scheduling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Scroll Indicator -->
+      <a href="#trust" class="scroll-indicator" aria-label="Scroll to highlights">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- C. TRUST AND HIGHLIGHTS SECTION -->
+    <section class="trust-strip" id="trust" aria-label="Clinic Core Commitments">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item reveal-up">
+            <div class="trust-icon"><i data-lucide="user-check"></i></div>
+            <div>
+              <h3>Personalized Dental Care</h3>
+              <p>Tailored clinical plans designed around your oral health needs.</p>
+            </div>
+          </div>
+          <div class="trust-item reveal-up">
+            <div class="trust-icon"><i data-lucide="cpu"></i></div>
+            <div>
+              <h3>Modern Dental Technology</h3>
+              <p>Digital diagnostics and precision instruments for gentle accuracy.</p>
+            </div>
+          </div>
+          <div class="trust-item reveal-up">
+            <div class="trust-icon"><i data-lucide="sparkles"></i></div>
+            <div>
+              <h3>Comfortable Environment</h3>
+              <p>Calm, hygienic operatories engineered to ease dental anxiety.</p>
+            </div>
+          </div>
+          <div class="trust-item reveal-up">
+            <div class="trust-icon"><i data-lucide="heart-handshake"></i></div>
+            <div>
+              <h3>Patient-Focused Treatment</h3>
+              <p>Clear explanations and honest options before every procedure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. DENTAL TREATMENTS (Asymmetric Bento Grid + Interactive Modals) -->
+    <section class="section treatments-section" id="treatments">
+      <div class="container">
+        <div class="section-header split-header">
+          <div>
+            <span class="section-eyebrow">Clinical Services</span>
+            <h2 class="section-title">Comprehensive Dental Treatments</h2>
+          </div>
+          <p class="section-lead">
+            From routine preventive cleanings to restorative implants and aesthetic smile design, every treatment follows evidence-based clinical protocols.
+          </p>
+        </div>
+
+        <div class="bento-treatments-grid">
+          <!-- Card 1: Featured Large -->
+          <article class="treatment-card bento-wide tilt-card reveal-up" data-treatment="general">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.general" alt="General Dentistry consultation" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="stethoscope"></i></div>
+              <h3>General Dentistry</h3>
+              <p>Comprehensive oral examinations, digital diagnostics, tooth-colored fillings, and preventive care for lasting oral wellness.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="general">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="rootCanal">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.rootCanal" alt="Root Canal Treatment equipment" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="shield-plus"></i></div>
+              <h3>Root Canal Treatment</h3>
+              <p>Precision endodontic therapy using modern rotary instruments to save infected natural teeth comfortably.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="rootCanal">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="implants">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.implants" alt="Dental Implants restoration" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="anchor"></i></div>
+              <h3>Dental Implants</h3>
+              <p>Biocompatible titanium tooth replacements engineered to restore natural chewing strength and aesthetics.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="implants">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="whitening">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1588776813677-77aaf5595b83?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.whitening" alt="Teeth Whitening care" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="sun"></i></div>
+              <h3>Teeth Whitening</h3>
+              <p>Safe, clinically supervised enamel brightening treatments designed to lift deep stains without sensitivity.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="whitening">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="orthodontics">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.orthodontics" alt="Orthodontics and Clear Aligners" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="align-center"></i></div>
+              <h3>Orthodontics &amp; Braces</h3>
+              <p>Clear aligners, ceramic braces, and modern orthodontic solutions to gently align crowded or spaced teeth.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="orthodontics">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 6: Featured Wide -->
+          <article class="treatment-card bento-wide tilt-card reveal-up" data-treatment="cosmetic">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.cosmetic" alt="Cosmetic Dentistry veneers and smile design" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="smile-plus"></i></div>
+              <h3>Cosmetic Dentistry</h3>
+              <p>Porcelain veneers, composite bonding, and digital smile makeovers crafted to harmonize with your natural facial features.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="cosmetic">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="pediatric">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.pediatric" alt="Pediatric Dentistry for children" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="baby"></i></div>
+              <h3>Pediatric Dentistry</h3>
+              <p>Gentle, anxiety-free dental checkups, fluoride protection, and pit-and-fissure sealants tailored for children.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="pediatric">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="treatment-card tilt-card reveal-up" data-treatment="cleaning">
+            <div class="treatment-img-wrap">
+              <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80" data-config-src="images.treatments.cleaning" alt="Ultrasonic Dental Cleaning and Scaling" loading="lazy" />
+            </div>
+            <div class="treatment-body">
+              <div class="treatment-icon-badge"><i data-lucide="droplets"></i></div>
+              <h3>Dental Cleaning</h3>
+              <p>Ultrasonic scaling and air-polishing to remove plaque, tartar, and surface stains while protecting gum health.</p>
+              <button type="button" class="btn-text treatment-modal-trigger" data-treatment="cleaning">
+                <span>Learn More</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. ABOUT THE CLINIC (Editorial Split-Screen) -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-image-frame clip-reveal" data-parallax="0.05">
+            <img
+              src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80"
+              data-config-src="images.aboutClinic"
+              alt="Clean modern interior of Pearl Dental & Smile Care"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-callout-card reveal-up">
+            <i data-lucide="shield-check" class="icon-teal"></i>
+            <div>
+              <strong>Multi-Stage Sterilization</strong>
+              <p>Class-B autoclave sterilization and single-use disposables for every patient visit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-up">
+          <span class="section-eyebrow">About Our Practice</span>
+          <h2 class="section-title">Thoughtful Dentistry Built Around Comfort &amp; Trust</h2>
+          <p class="about-lead">
+            Located in Hubballi, <strong data-config="clinicName">Pearl Dental &amp; Smile Care</strong> was designed to replace the clinical stress of traditional dental visits with calm transparency and modern precision.
+          </p>
+          <p>
+            We believe great dentistry begins with listening. Before recommending any procedure, we walk you through intraoral visuals, explain conservative treatment options clearly, and prioritize pain-minimized techniques at every step.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <h4>Patient-Centered Philosophy</h4>
+              <p>No rushed appointments—every consultation allocates dedicated time for your questions and comfort.</p>
+            </div>
+            <div class="pillar">
+              <h4>Modern Clinical Infrastructure</h4>
+              <p>Equipped with low-radiation digital radiography, ergonomic dental chairs, and precision rotary systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. MEET OUR DENTIST -->
+    <section class="section dentist-section" id="dentist">
+      <div class="container">
+        <div class="dentist-card reveal-up">
+          <div class="dentist-photo-col">
+            <div class="dentist-img-frame clip-reveal">
+              <img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=80"
+                data-config-src="dentist.photo"
+                alt="Lead Dental Surgeon Portrait Placeholder"
+                loading="lazy"
+              />
+            </div>
+            <span class="placeholder-tag" data-demo-only>Illustrative Demo Profile</span>
+          </div>
+
+          <div class="dentist-info-col">
+            <span class="section-eyebrow">Lead Clinician</span>
+            <h2 class="dentist-name" data-config="dentist.name">Dr. [Dentist Name Placeholder], BDS, MDS</h2>
+            <p class="dentist-qual" data-config="dentist.qualifications">[Qualification Placeholder — e.g., MDS in Prosthodontics &amp; Implantology]</p>
+            <div class="dentist-spec-badge">
+              <i data-lucide="award" class="icon-sm"></i>
+              <span data-config="dentist.specialization">Restorative, Cosmetic &amp; Preventive Dentistry</span>
+            </div>
+
+            <p class="dentist-bio" data-config="dentist.bio">
+              Dedicated to evidence-based, minimally invasive dental care. Our clinical philosophy prioritizes patient comfort, transparent treatment planning, and long-term oral health over rushed procedures.
+            </p>
+
+            <div class="dentist-meta-note" data-demo-only>
+              <i data-lucide="info" class="icon-sm"></i>
+              <span>Note: Doctor name, degrees, and registration details are editable placeholders configured via <code>config.js</code>.</span>
+            </div>
+
+            <div class="dentist-actions">
+              <a href="#appointment" class="btn btn-primary magnetic-btn">
+                <span>Book Consultation</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. WHY CHOOSE US (Interactive Spotlight Grid) -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-header centered-header">
+          <span class="section-eyebrow">Why Patients Trust Us</span>
+          <h2 class="section-title">Clinical Standards Designed for Peace of Mind</h2>
+        </div>
+
+        <div class="why-grid" id="whyGrid">
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="microscope"></i></div>
+            <h3>Modern Equipment</h3>
+            <p>Contemporary diagnostic tools and ergonomic chairs engineered for accurate, gentle care.</p>
+          </div>
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="file-check-2"></i></div>
+            <h3>Personalized Treatment Plans</h3>
+            <p>Customized care roadmaps tailored to your dental anatomy, timeline, and goals.</p>
+          </div>
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="feather"></i></div>
+            <h3>Comfortable Dental Experience</h3>
+            <p>Soothing interiors and gentle anesthetic techniques designed for anxious patients.</p>
+          </div>
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="message-square-text"></i></div>
+            <h3>Transparent Communication</h3>
+            <p>Clear explanations of diagnosis, alternatives, and estimated costs before starting care.</p>
+          </div>
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="calendar-range"></i></div>
+            <h3>Convenient Appointments</h3>
+            <p>Flexible morning and evening slots in Hubballi with quick WhatsApp scheduling.</p>
+          </div>
+          <div class="why-card reveal-up">
+            <div class="why-icon"><i data-lucide="heart-pulse"></i></div>
+            <h3>Patient-Focused Care</h3>
+            <p>Conservative dentistry focused on preserving natural tooth structure whenever possible.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. SMILE TRANSFORMATION (Interactive Before & After Slider) -->
+    <section class="section transformation-section" id="transformation">
+      <div class="container transformation-grid">
+        <div class="transformation-copy reveal-up">
+          <span class="section-eyebrow">Aesthetic Precision</span>
+          <h2 class="section-title">Natural-Looking Smile Enhancements</h2>
+          <p>
+            Subtle refinements in shade, alignment, and enamel symmetry can transform confidence while preserving natural tooth character.
+          </p>
+          <p class="disclaimer-box">
+            <i data-lucide="alert-circle" class="icon-sm"></i>
+            <span><strong>Illustrative Demonstration:</strong> The comparison slider displays illustrative stock imagery to demonstrate interactive visual presentation—not actual patient treatment outcomes.</span>
+          </p>
+        </div>
+
+        <div class="comparison-wrapper reveal-up">
+          <div class="comparison-slider" id="comparisonSlider" role="region" aria-label="Interactive before and after image comparison">
+            <!-- After Image (Full Base) -->
+            <img
+              src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1100&q=80"
+              data-config-src="images.afterSmile"
+              alt="Illustrative aesthetic smile enhancement view"
+              class="comp-img comp-after"
+              draggable="false"
+            />
+            <span class="comp-badge badge-after">Illustrative After</span>
+
+            <!-- Before Image (Clipped Overlay) -->
+            <div class="comp-before-overlay" id="compBeforeOverlay">
+              <img
+                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100&q=80"
+                data-config-src="images.beforeSmile"
+                alt="Illustrative initial dental consultation view"
+                class="comp-img comp-before"
+                draggable="false"
+              />
+              <span class="comp-badge badge-before">Illustrative Before</span>
+            </div>
+
+            <!-- Draggable Divider Handle -->
+            <div class="comp-handle" id="compHandle" role="slider" tabindex="0" aria-label="Slide to compare before and after images" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <div class="comp-line"></div>
+              <div class="comp-knob">
+                <i data-lucide="chevrons-left-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. CLINIC GALLERY (Masonry + Fullscreen Lightbox) -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header split-header">
+          <div>
+            <span class="section-eyebrow">Inside the Clinic</span>
+            <h2 class="section-title">Calm Spaces &amp; Clinical Precision</h2>
+          </div>
+          <p class="section-lead">
+            Explore our reception lounge, treatment suites, and diagnostic environment. Click any photograph to inspect in full screen.
+          </p>
+        </div>
+
+        <div class="masonry-gallery" id="masonryGallery">
+          <!-- Populated dynamically from config.js with static HTML fallback -->
+        </div>
+      </div>
+    </section>
+
+    <!-- J. APPOINTMENT PROCESS (Scroll-Animated 4-Step Timeline) -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-header centered-header">
+          <span class="section-eyebrow">Your Visit Journey</span>
+          <h2 class="section-title">Simple, Transparent Care in Four Steps</h2>
+        </div>
+
+        <div class="timeline-container" id="timelineContainer">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <div class="timeline-steps">
+            <div class="timeline-step reveal-up">
+              <div class="step-marker">01</div>
+              <h3>Book an Appointment</h3>
+              <p>Choose your preferred treatment, date, and time slot online and send your request via WhatsApp.</p>
+            </div>
+            <div class="timeline-step reveal-up">
+              <div class="step-marker">02</div>
+              <h3>Dental Consultation</h3>
+              <p>Meet with the dentist for a thorough oral evaluation, digital imaging if required, and open discussion.</p>
+            </div>
+            <div class="timeline-step reveal-up">
+              <div class="step-marker">03</div>
+              <h3>Personalized Treatment Plan</h3>
+              <p>Receive a clear breakdown of recommended options, visit timelines, and transparent pricing.</p>
+            </div>
+            <div class="timeline-step reveal-up">
+              <div class="step-marker">04</div>
+              <h3>Follow-up Care</h3>
+              <p>Dedicated post-treatment guidance and periodic preventive checkups to protect your smile long term.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- K. TESTIMONIALS (Placeholder Carousel) -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header split-header">
+          <div>
+            <span class="section-eyebrow">Patient Experiences</span>
+            <h2 class="section-title">What Patients Value Most</h2>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="prevTestimonial" aria-label="Previous testimonial">
+              <i data-lucide="arrow-left"></i>
+            </button>
+            <button type="button" class="carousel-btn" id="nextTestimonial" aria-label="Next testimonial">
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-viewport">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card">
+              <span class="testimonial-demo-pill">Sample Placeholder Review</span>
+              <blockquote>
+                “The clinic environment feels calm and spotless. Every step of my consultation was explained clearly without any pressure, making the entire visit comfortable.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">P1</div>
+                <div>
+                  <strong>[Patient Name Placeholder]</strong>
+                  <span>Dental Consultation • Hubballi</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-demo-pill">Sample Placeholder Review</span>
+              <blockquote>
+                “Booking an evening appointment through WhatsApp was effortless, and the doctor took time to show digital images and discuss preventive care options.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">P2</div>
+                <div>
+                  <strong>[Patient Name Placeholder]</strong>
+                  <span>Preventive Care • Vidya Nagar</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <span class="testimonial-demo-pill">Sample Placeholder Review</span>
+              <blockquote>
+                “Modern equipment, gentle approach, and transparent guidance throughout the treatment plan. Highly reassuring experience for family dental visits.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar">P3</div>
+                <div>
+                  <strong>[Patient Name Placeholder]</strong>
+                  <span>Restorative Care • Hubli–Dharwad</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="section-footnote" data-demo-only>
+          * Placeholder testimonials shown for layout demonstration. Verified patient feedback will be added upon clinic onboarding.
+        </p>
+      </div>
+    </section>
+
+    <!-- L. FREQUENTLY ASKED QUESTIONS (Smooth Accordion) -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro reveal-up">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2 class="section-title">Everything You Need to Know Before Your Visit</h2>
+          <p>Have a specific question about a procedure or appointment availability? Reach out directly via phone or WhatsApp.</p>
+          <a href="#contact" class="btn btn-secondary">Contact Clinic Desk</a>
+        </div>
+
+        <div class="accordion-list reveal-up" id="faqAccordion">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>How can I book an appointment?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Fill out the appointment request form on this page with your preferred treatment, date, and time. Submitting the form prepares a prefilled WhatsApp message directly to our clinic desk for quick confirmation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What dental treatments are available?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>We provide General Dentistry, Root Canal Treatment, Dental Implants, Teeth Whitening, Orthodontics &amp; Braces, Cosmetic Dentistry, Pediatric Dentistry, and Ultrasonic Dental Cleaning.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>How often should I visit a dentist?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>For most adults and children, a routine dental checkup and professional cleaning every six months helps detect cavities or gum inflammation early before complex treatment is needed.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Are consultations available for children?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Yes. We offer gentle pediatric dental consultations focused on preventive care, cavity protection, and building positive oral hygiene habits in a calm, welcoming environment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What are the clinic timings?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Our regular hours are <span data-config="openingHours.weekdays">Mon – Sat: 10:00 AM – 2:00 PM &amp; 5:00 PM – 8:30 PM</span>, with Sunday consultations available by prior appointment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Where is the clinic located?</span>
+              <i data-lucide="plus" class="accordion-icon"></i>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>We are located at <span data-config="contact.address">2nd Floor, Vidya Nagar Main Road, Near BVB Campus, Hubballi, Karnataka 580031</span>. You can open turn-by-turn directions directly in the Contact section below.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- M. APPOINTMENT BOOKING SECTION (WhatsApp Prefill Integration) -->
+    <section class="section booking-section" id="appointment">
+      <div class="container">
+        <div class="booking-shell reveal-up">
+          <div class="booking-info">
+            <span class="section-eyebrow">Schedule a Visit</span>
+            <h2 class="section-title">Request Your Dental Appointment</h2>
+            <p>
+              Complete your preferred visit details below. Clicking submit opens WhatsApp with your structured appointment request ready to send to our reception team.
+            </p>
+
+            <div class="booking-notice-card">
+              <i data-lucide="message-circle" class="icon-teal"></i>
+              <div>
+                <strong>How WhatsApp Confirmation Works</strong>
+                <p>Your appointment is confirmed once our clinic desk replies to your WhatsApp message with slot availability.</p>
+              </div>
+            </div>
+
+            <div class="booking-direct-contact">
+              <span>Prefer speaking directly?</span>
+              <a href="tel:+919845000000" data-config-href="phoneHref" class="direct-phone-link">
+                <i data-lucide="phone-call" class="icon-sm"></i>
+                <span data-config="phoneDisplay">+91 98450 00000</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="booking-form" id="appointmentForm" novalidate>
+            <div class="form-group">
+              <label for="patientName">Full Name <span class="req">*</span></label>
+              <input type="text" id="patientName" name="patientName" placeholder="Enter your full name" required autocomplete="name" />
+              <span class="field-error" id="errorName" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="patientPhone">Phone Number (WhatsApp) <span class="req">*</span></label>
+              <input type="tel" id="patientPhone" name="patientPhone" placeholder="e.g., 98450 12345" required autocomplete="tel" />
+              <span class="field-error" id="errorPhone" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="treatmentSelect">Treatment Selection <span class="req">*</span></label>
+              <select id="treatmentSelect" name="treatmentSelect" required>
+                <option value="">Select a dental service</option>
+                <option value="General Dentistry Consultation">General Dentistry Consultation</option>
+                <option value="Root Canal Treatment">Root Canal Treatment</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Teeth Whitening">Teeth Whitening</option>
+                <option value="Orthodontics & Braces">Orthodontics &amp; Braces</option>
+                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+                <option value="Dental Cleaning & Scaling">Dental Cleaning &amp; Scaling</option>
+              </select>
+              <span class="field-error" id="errorTreatment" aria-live="polite"></span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date <span class="req">*</span></label>
+                <input type="date" id="preferredDate" name="preferredDate" required />
+                <span class="field-error" id="errorDate" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="preferredTime">Preferred Time <span class="req">*</span></label>
+                <select id="preferredTime" name="preferredTime" required>
+                  <option value="">Select time slot</option>
+                  <option value="Morning (10:00 AM – 12:00 PM)">Morning (10:00 AM – 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM – 2:00 PM)">Afternoon (12:00 PM – 2:00 PM)</option>
+                  <option value="Evening (5:00 PM – 7:00 PM)">Evening (5:00 PM – 7:00 PM)</option>
+                  <option value="Late Evening (7:00 PM – 8:30 PM)">Late Evening (7:00 PM – 8:30 PM)</option>
+                </select>
+                <span class="field-error" id="errorTime" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full btn-lg ripple-btn">
+              <i data-lucide="send" class="icon-sm"></i>
+              <span>Continue to WhatsApp Request</span>
+            </button>
+
+            <!-- Transparent WhatsApp Handoff Status Box -->
+            <div class="whatsapp-handoff-box" id="whatsappHandoffBox" hidden role="status" aria-live="polite">
+              <div class="handoff-header">
+                <i data-lucide="external-link" class="icon-teal"></i>
+                <strong>WhatsApp Request Prepared</strong>
+              </div>
+              <p>
+                Your appointment request has been formatted for WhatsApp. Please send the prefilled message in WhatsApp—<strong>your appointment is confirmed only after our clinic team replies</strong>.
+              </p>
+              <a href="#" id="manualWhatsappLink" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                Open WhatsApp Again
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- N. CONTACT AND LOCATION -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-details reveal-up">
+          <span class="section-eyebrow">Visit Our Clinic</span>
+          <h2 class="section-title">Location &amp; Contact Details</h2>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <h3>Clinic Address</h3>
+                <p data-config="contact.address">2nd Floor, Vidya Nagar Main Road, Near BVB Campus, Hubballi, Karnataka 580031</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <h3>Phone &amp; WhatsApp</h3>
+                <p>
+                  <a href="tel:+919845000000" data-config-href="phoneHref" data-config="phoneDisplay">+91 98450 00000</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <h3>Email Address</h3>
+                <p>
+                  <a href="mailto:care@pearldentalhubballi.example.com" id="clinicEmailLink" data-config="contact.email">care@pearldentalhubballi.example.com</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i data-lucide="clock"></i></div>
+              <div>
+                <h3>Opening Hours</h3>
+                <p data-config="openingHours.weekdays">Mon – Sat: 10:00 AM – 2:00 PM &amp; 5:00 PM – 8:30 PM</p>
+                <p class="sub-hours" data-config="openingHours.sunday">Sunday: By Prior Appointment Only</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-row">
+            <a href="https://maps.google.com/?q=Vidya+Nagar+Hubballi+Karnataka" id="directionsBtn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i data-lucide="navigation" class="icon-sm"></i>
+              <span>Get Directions</span>
+            </a>
+            <a href="tel:+919845000000" data-config-href="phoneHref" class="btn btn-secondary">
+              <i data-lucide="phone" class="icon-sm"></i>
+              <span>Call Clinic</span>
+            </a>
+            <a href="#appointment" id="contactWhatsappBtn" class="btn btn-outline-teal">
+              <i data-lucide="message-circle" class="icon-sm"></i>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame reveal-up">
+          <iframe
+            id="googleMapIframe"
+            title="Clinic Location Map in Hubballi, Karnataka"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3847.456789012345!2d75.1213!3d15.3647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8d7356f000001%3A0x123456789abcdef!2sVidya%20Nagar%2C%20Hubballi%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- O. PREMIUM FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo">
+            <div class="logo-mark">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="40" height="40" rx="12" fill="currentColor" fill-opacity="0.15"/>
+                <path d="M20 8C14.5 8 10.5 11.6 10.5 16.8C10.5 20.6 12.1 23.5 13 28.3C13.8 32.1 14.6 35 16.8 35C18.7 35 19.1 29 20 29C20.9 29 21.3 35 23.2 35C25.4 35 26.2 32.1 27 28.3C27.9 23.5 29.5 20.6 29.5 16.8C29.5 11.6 25.5 8 20 8Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="logo-title" data-config="clinicName">Pearl Dental &amp; Smile Care</span>
+          </a>
+          <p class="footer-desc">
+            Modern, patient-focused dental care in Hubballi, Karnataka. Committed to comfort, hygiene, and transparent clinical guidance.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com" id="footerInstagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="https://facebook.com" id="footerFacebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i data-lucide="facebook"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About the Clinic</a></li>
+            <li><a href="#dentist">Our Dentist</a></li>
+            <li><a href="#gallery">Clinic Gallery</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dental Treatments</h4>
+          <ul>
+            <li><a href="#treatments">General Dentistry</a></li>
+            <li><a href="#treatments">Root Canal Treatment</a></li>
+            <li><a href="#treatments">Dental Implants</a></li>
+            <li><a href="#treatments">Teeth Whitening</a></li>
+            <li><a href="#treatments">Orthodontics &amp; Braces</a></li>
+            <li><a href="#treatments">Cosmetic &amp; Pediatric Care</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact-list">
+            <li data-config="contact.address">2nd Floor, Vidya Nagar Main Road, Hubballi, Karnataka 580031</li>
+            <li><a href="tel:+919845000000" data-config-href="phoneHref" data-config="phoneDisplay">+91 98450 00000</a></li>
+            <li><a href="mailto:care@pearldentalhubballi.example.com" id="footerEmailLink" data-config="contact.email">care@pearldentalhubballi.example.com</a></li>
+            <li data-config="openingHours.weekdays">Mon – Sat: 10:00 AM – 8:30 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <span data-config="clinicName">Pearl Dental &amp; Smile Care</span>. All rights reserved.</p>
+        <div class="footer-legal">
+          <button type="button" class="privacy-trigger" id="privacyPolicyBtn">Privacy Policy</button>
+          <span class="sep">•</span>
+          <span>Designed &amp; Developed by <strong>WebMuseHub</strong></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Desktop WhatsApp Button & Scroll-to-Top -->
+  <div class="floating-controls">
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+    <a href="#appointment" class="floating-whatsapp" id="floatingWhatsappBtn" aria-label="Book via WhatsApp">
+      <i data-lucide="message-circle"></i>
+      <span class="wa-tooltip">WhatsApp Desk</span>
+    </a>
+  </div>
+
+  <!-- Sticky Mobile Bottom Action Bar -->
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+919845000000" data-config-href="phoneHref" class="sticky-bar-btn sticky-call">
+      <i data-lucide="phone" class="icon-sm"></i>
+      <span>Call Now</span>
+    </a>
+    <a href="#appointment" class="sticky-bar-btn sticky-book">
+      <i data-lucide="calendar-check" class="icon-sm"></i>
+      <span>Book Appointment</span>
+    </a>
+  </div>
+
+  <!-- TREATMENT INFORMATION MODAL -->
+  <div class="modal-backdrop" id="treatmentModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTreatmentTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeTreatmentModal" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-content">
+        <span class="section-eyebrow" id="modalTreatmentCategory">Clinical Overview</span>
+        <h3 id="modalTreatmentTitle">Treatment Title</h3>
+        <p id="modalTreatmentDesc" class="modal-lead"></p>
+
+        <div class="modal-details-grid">
+          <div class="modal-detail-box">
+            <h4>What to Expect</h4>
+            <ul id="modalTreatmentPoints"></ul>
+          </div>
+          <div class="modal-detail-box">
+            <h4>Clinical Approach</h4>
+            <p id="modalTreatmentApproach"></p>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#appointment" class="btn btn-primary" id="modalBookBtn">
+            <span>Request Consultation for This Treatment</span>
+            <i data-lucide="arrow-right" class="icon-sm"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY FULLSCREEN LIGHTBOX -->
+  <div class="lightbox-backdrop" id="galleryLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Clinic Image Lightbox">
+    <button type="button" class="lightbox-close" id="closeLightbox" aria-label="Close image preview">
+      <i data-lucide="x"></i>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <i data-lucide="chevron-left"></i>
+    </button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- PRIVACY POLICY MODAL -->
+  <div class="modal-backdrop" id="privacyModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closePrivacyModal" aria-label="Close privacy policy">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-content">
+        <span class="section-eyebrow">Patient Privacy</span>
+        <h3 id="privacyModalTitle">Privacy Policy</h3>
+        <p class="modal-lead">
+          <span data-config="clinicName">Pearl Dental &amp; Smile Care</span> respects your personal and medical privacy.
+        </p>
+        <div class="privacy-copy">
+          <p><strong>1. Appointment Information:</strong> Details entered into our appointment request form (name, phone number, preferred treatment, date, and time) are formatted locally in your browser to initiate a direct WhatsApp message to our clinic desk. No personal health records are stored on public web servers.</p>
+          <p><strong>2. Communication Consent:</strong> By initiating a WhatsApp appointment request or phone call, you consent to receiving appointment scheduling responses from our reception team.</p>
+          <p><strong>3. Third-Party Services:</strong> Embedded maps and WhatsApp links operate under their respective privacy policies.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Deferred) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
