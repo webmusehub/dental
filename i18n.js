@@ -77,7 +77,7 @@ const TRANSLATIONS = {
   "Dental Implants": ["ದಂತ ಇಂಪ್ಲಾಂಟ್‌ಗಳು", "डेंटल इम्प्लांट", "डेंटल इम्प्लांट"],
   "Biocompatible titanium tooth replacements engineered to restore natural chewing strength and aesthetics.": ["ಅಗಿಯುವ ಶಕ್ತಿ ಮತ್ತು ಅಂದವನ್ನು ಮರಳಿ ತರಲು ದೇಹಕ್ಕೆ ಹೊಂದುವ ಟೈಟಾನಿಯಂ ಕೃತಕ ಹಲ್ಲುಗಳು.", "चबाने की प्राकृतिक शक्ति और सुंदरता लौटाने के लिए शरीर के अनुकूल टाइटेनियम के दाँत।", "चावण्याची नैसर्गिक ताकद आणि सौंदर्य परत मिळवण्यासाठी शरीराला अनुकूल टायटॅनियमचे दात."],
   "Teeth Whitening": ["ಹಲ್ಲು ಬಿಳಿಗೊಳಿಸುವಿಕೆ", "दाँतों की सफ़ेदी", "दात पांढरे करणे"],
-  "Safe, clinically supervised enamel brightening treatments designed to lift deep stains without sensitivity.": ["ಸೂಕ್ಷ್ಮತೆ ಉಂಟಾಗದಂತೆ ಆಳವಾದ ಕಲೆಗಳನ್ನು ತೆಗೆಯಲು ವೈದ್ಯರ ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಸುರಕ್ಷಿತ ಚಿಕಿತ್ಸೆ.", "संवेदनशीलता के बिना गहरे दाग हटाने के लिए डॉक्टर की देखरेख में सुरक्षित उपचार।", "संवेदनशीलता न होता खोल डाग काढण्यासाठी डॉक्टरांच्या देखरेखीखाली सुरक्षित उपचार."],
+  "Safe, clinically supervised enamel brightening treatments designed to lift deep stains. Some people may feel short-term sensitivity.": ["ಆಳವಾದ ಕಲೆಗಳನ್ನು ತೆಗೆಯಲು ವೈದ್ಯರ ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಸುರಕ್ಷಿತ ಚಿಕಿತ್ಸೆ. ಕೆಲವರಿಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಹಲ್ಲು ಜುಮ್ಮೆನಿಸಬಹುದು.", "गहरे दाग हटाने के लिए डॉक्टर की देखरेख में सुरक्षित उपचार। कुछ लोगों को थोड़े समय के लिए दाँतों में झनझनाहट महसूस हो सकती है।", "खोल डाग काढण्यासाठी डॉक्टरांच्या देखरेखीखाली सुरक्षित उपचार. काही लोकांना थोड्या काळासाठी दात संवेदनशील वाटू शकतात."],
   "Orthodontics & Braces": ["ಹಲ್ಲು ಜೋಡಣೆ ಮತ್ತು ಬ್ರೇಸಸ್", "ऑर्थोडॉन्टिक्स और ब्रेसेस", "ऑर्थोडॉन्टिक्स आणि ब्रेसेस"],
   "Clear aligners, ceramic braces, and modern orthodontic solutions to gently align crowded or spaced teeth.": ["ಒತ್ತಾದ ಅಥವಾ ಅಂತರವಿರುವ ಹಲ್ಲುಗಳನ್ನು ನಿಧಾನವಾಗಿ ಸರಿಪಡಿಸಲು ಕ್ಲಿಯರ್ ಅಲೈನರ್, ಸೆರಾಮಿಕ್ ಬ್ರೇಸಸ್ ಮತ್ತು ಆಧುನಿಕ ಪರಿಹಾರಗಳು.", "भीड़ वाले या दूरी वाले दाँतों को धीरे-धीरे सीधा करने के लिए क्लियर अलाइनर, सिरेमिक ब्रेसेस और आधुनिक समाधान।", "दाटीवाटीचे किंवा फट असलेले दात हळुवारपणे सरळ करण्यासाठी क्लिअर अलाइनर, सिरॅमिक ब्रेसेस आणि आधुनिक उपाय."],
   "Cosmetic Dentistry": ["ಸೌಂದರ್ಯ ದಂತ ಚಿಕಿತ್ಸೆ", "कॉस्मेटिक दंत चिकित्सा", "कॉस्मेटिक दंतचिकित्सा"],
@@ -87,6 +87,10 @@ const TRANSLATIONS = {
   "Dental Cleaning": ["ಹಲ್ಲು ಶುಚಿಗೊಳಿಸುವಿಕೆ", "दाँतों की सफ़ाई", "दातांची स्वच्छता"],
   "Ultrasonic scaling and air-polishing to remove plaque, tartar, and surface stains while protecting gum health.": ["ಒಸಡಿನ ಆರೋಗ್ಯ ಕಾಪಾಡುತ್ತಾ ಪ್ಲಾಕ್, ಟಾರ್ಟರ್ ಮತ್ತು ಮೇಲ್ಮೈ ಕಲೆಗಳನ್ನು ತೆಗೆಯುವ ಅಲ್ಟ್ರಾಸಾನಿಕ್ ಸ್ಕೇಲಿಂಗ್ ಮತ್ತು ಏರ್-ಪಾಲಿಶಿಂಗ್.", "मसूड़ों की सेहत बनाए रखते हुए प्लाक, टार्टर और ऊपरी दाग हटाने के लिए अल्ट्रासोनिक स्केलिंग और एयर-पॉलिशिंग।", "हिरड्यांचे आरोग्य जपत प्लाक, टार्टर आणि वरवरचे डाग काढणारे अल्ट्रासोनिक स्केलिंग व एअर-पॉलिशिंग."],
   "Cosmetic & Pediatric Care": ["ಸೌಂದರ್ಯ ಮತ್ತು ಮಕ್ಕಳ ಚಿಕಿತ್ಸೆ", "कॉस्मेटिक और बच्चों की देखभाल", "कॉस्मेटिक आणि मुलांची काळजी"],
+
+  // Treatment rates
+  "Treatment rates": ["ಚಿಕಿತ್ಸಾ ದರಗಳು", "उपचार की दरें", "उपचारांचे दर"],
+  "Sample rates": ["ಮಾದರಿ ದರಗಳು", "नमूना दरें", "नमुना दर"],
 
   // About
   "Multi-Stage Sterilization": ["ಬಹು ಹಂತದ ಕ್ರಿಮಿಶುದ್ಧೀಕರಣ", "कई चरणों में स्टरलाइज़ेशन", "बहुस्तरीय निर्जंतुकीकरण"],
@@ -188,9 +192,8 @@ const TRANSLATIONS = {
   "Our regular hours are": ["ನಮ್ಮ ನಿಯಮಿತ ಸಮಯ:", "हमारा नियमित समय:", "आमची नियमित वेळ:"],
   ", with Sunday consultations available by prior appointment.": [". ಭಾನುವಾರದ ಸಮಾಲೋಚನೆ ಮುಂಗಡ ಬುಕಿಂಗ್ ಮೂಲಕ ಲಭ್ಯ.", "। रविवार को परामर्श पूर्व अपॉइंटमेंट से उपलब्ध है।", ". रविवारी पूर्वनियोजित अपॉइंटमेंटने सल्लामसलत उपलब्ध आहे."],
   "Where is the clinic located?": ["ಕ್ಲಿನಿಕ್ ಎಲ್ಲಿದೆ?", "क्लिनिक कहाँ है?", "क्लिनिक कुठे आहे?"],
-  "We are located at": ["ನಮ್ಮ ವಿಳಾಸ:", "हमारा पता:", "आमचा पत्ता:"],
+  "Your clinic address will appear here.": ["ನಿಮ್ಮ ಕ್ಲಿನಿಕ್ ವಿಳಾಸ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.", "आपके क्लिनिक का पता यहाँ दिखाई देगा।", "तुमच्या क्लिनिकचा पत्ता येथे दिसेल."],
   "Your clinic address here": ["ನಿಮ್ಮ ಕ್ಲಿನಿಕ್ ವಿಳಾಸ ಇಲ್ಲಿ", "आपके क्लिनिक का पता यहाँ", "तुमच्या क्लिनिकचा पत्ता येथे"],
-  ". You can open turn-by-turn directions directly in the Contact section below.": [". ಕೆಳಗಿನ ಸಂಪರ್ಕ ವಿಭಾಗದಲ್ಲಿ ದಾರಿಯನ್ನು ನೇರವಾಗಿ ನೋಡಬಹುದು.", "। नीचे संपर्क भाग में आप सीधे रास्ता देख सकते हैं।", ". खालील संपर्क विभागात तुम्ही थेट मार्ग पाहू शकता."],
 
   // Booking
   "Schedule a Visit": ["ಭೇಟಿ ನಿಗದಿಪಡಿಸಿ", "विज़िट तय करें", "भेट निश्चित करा"],
@@ -224,6 +227,15 @@ const TRANSLATIONS = {
   "Please select a dental treatment.": ["ದಯವಿಟ್ಟು ಚಿಕಿತ್ಸೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.", "कृपया उपचार चुनें।", "कृपया उपचार निवडा."],
   "Please choose a preferred date.": ["ದಯವಿಟ್ಟು ದಿನಾಂಕವನ್ನು ಆಯ್ಕೆಮಾಡಿ.", "कृपया तारीख चुनें।", "कृपया तारीख निवडा."],
   "Please choose a preferred time slot.": ["ದಯವಿಟ್ಟು ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.", "कृपया समय चुनें।", "कृपया वेळ निवडा."],
+
+  // WhatsApp messages ({clinic} is filled in automatically)
+  "Hello {clinic}, I would like to inquire about a dental appointment.": ["ನಮಸ್ಕಾರ {clinic}, ದಂತ ಚಿಕಿತ್ಸೆಯ ಭೇಟಿಯ ಬಗ್ಗೆ ವಿಚಾರಿಸಲು ಬಯಸುತ್ತೇನೆ.", "नमस्ते {clinic}, मुझे दंत अपॉइंटमेंट के बारे में जानकारी चाहिए।", "नमस्कार {clinic}, मला दंत अपॉइंटमेंटबद्दल माहिती हवी आहे."],
+  "Hello {clinic},": ["ನಮಸ್ಕಾರ {clinic},", "नमस्ते {clinic},", "नमस्कार {clinic},"],
+  "I would like to request a dental appointment:": ["ದಂತ ಚಿಕಿತ್ಸೆಗಾಗಿ ಭೇಟಿಯ ಸಮಯ ಕೋರುತ್ತಿದ್ದೇನೆ:", "मैं दंत अपॉइंटमेंट के लिए अनुरोध करना चाहता/चाहती हूँ:", "मला दंत अपॉइंटमेंटसाठी विनंती करायची आहे:"],
+  "Patient Name": ["ರೋಗಿಯ ಹೆಸರು", "मरीज़ का नाम", "रुग्णाचे नाव"],
+  "Phone": ["ಫೋನ್", "फ़ोन", "फोन"],
+  "Treatment": ["ಚಿಕಿತ್ಸೆ", "उपचार", "उपचार"],
+  "Please let me know slot availability. Thank you!": ["ದಯವಿಟ್ಟು ಲಭ್ಯವಿರುವ ಸಮಯವನ್ನು ತಿಳಿಸಿ. ಧನ್ಯವಾದಗಳು!", "कृपया उपलब्ध समय बताएँ। धन्यवाद!", "कृपया उपलब्ध वेळ कळवा. धन्यवाद!"],
 
   // Contact & footer
   "Visit Our Clinic": ["ನಮ್ಮ ಕ್ಲಿನಿಕ್‌ಗೆ ಬನ್ನಿ", "हमारे क्लिनिक आएँ", "आमच्या क्लिनिकला भेट द्या"],
@@ -387,6 +399,15 @@ const I18N = (() => {
     return `${DAY_PARTS[lang][h < 12 ? 0 : h < 16 ? 1 : h < 20 ? 2 : 3]} ${clock}`;
   }
 
+  // "2026-12-28" -> "28 Dec 2026", or "28 ಡಿಸೆಂಬರ್ 2026" etc. (always with 0-9 digits)
+  function formatDate(date) {
+    return new Date(`${date}T00:00:00`).toLocaleDateString(`${lang}-IN-u-nu-latn`, {
+      day: "numeric",
+      month: lang === "en" ? "short" : "long",
+      year: "numeric"
+    });
+  }
+
   function translateTextNode(node) {
     if (!originalText.has(node)) originalText.set(node, node.nodeValue);
     const english = originalText.get(node);
@@ -465,5 +486,5 @@ const I18N = (() => {
     }).observe(document.body, { childList: true, subtree: true });
   }
 
-  return { init, t, formatTime };
+  return { init, t, formatTime, formatDate };
 })();

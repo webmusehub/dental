@@ -77,13 +77,25 @@ document.addEventListener("DOMContentLoaded", () => {
       mapIframe.src = cfg.contact.googleMapsEmbedUrl;
     }
 
-    const waBaseUrl = `https://wa.me/${cfg.contact?.whatsappNumber}?text=${encodeURIComponent(
-      `Hello ${cfg.clinicName}, I would like to inquire about a dental appointment.`
-    )}`;
-    ["floatingWhatsappBtn", "contactWhatsappBtn"].forEach((id) => {
-      const btn = document.getElementById(id);
-      if (btn) btn.href = waBaseUrl;
-    });
+    // The prefilled message follows the language selected on the site
+    const updateWhatsappLinks = () => {
+      const text = I18N.t("Hello {clinic}, I would like to inquire about a dental appointment.", {
+        clinic: cfg.clinicName
+      });
+      ["floatingWhatsappBtn", "contactWhatsappBtn"].forEach((id) => {
+        const btn = document.getElementById(id);
+        if (btn) btn.href = `https://wa.me/${cfg.contact?.whatsappNumber}?text=${encodeURIComponent(text)}`;
+      });
+    };
+    updateWhatsappLinks();
+    document.addEventListener("languagechange", updateWhatsappLinks);
+
+    const ratesList = document.getElementById("ratesList");
+    if (ratesList && Array.isArray(cfg.treatmentRates)) {
+      ratesList.innerHTML = cfg.treatmentRates
+        .map((rate) => `<div class="rate-row"><dt>${rate.name}</dt><dd>${rate.price}</dd></div>`)
+        .join("");
+    }
 
     const igLink = document.getElementById("footerInstagram");
     const fbLink = document.getElementById("footerFacebook");
@@ -706,6 +718,34 @@ document.addEventListener("DOMContentLoaded", () => {
     preferredDateInput.setAttribute("min", today);
   }
 
+  let lastBooking = null;
+
+  // Builds the booking message in the language selected on the site
+  function buildBookingUrl({ name, phone, treatment, date, time }) {
+    const { t, formatDate } = I18N;
+    const clinicName = CLINIC_CONFIG?.clinicName || "Demo Dental Clinic";
+    const waNumber = CLINIC_CONFIG?.contact?.whatsappNumber || "917892489273";
+    const message = [
+      t("Hello {clinic},", { clinic: clinicName }),
+      t("I would like to request a dental appointment:"),
+      "",
+      `• *${t("Patient Name")}:* ${name}`,
+      `• *${t("Phone")}:* ${phone}`,
+      `• *${t("Treatment")}:* ${t(treatment)}`,
+      `• *${t("Preferred Date")}:* ${formatDate(date)}`,
+      `• *${t("Preferred Time")}:* ${t(time)}`,
+      "",
+      t("Please let me know slot availability. Thank you!")
+    ].join("\n");
+    return `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+  }
+
+  // Keep "Open WhatsApp Again" in step if the language changes after booking
+  document.addEventListener("languagechange", () => {
+    const manualLink = document.getElementById("manualWhatsappLink");
+    if (lastBooking && manualLink) manualLink.href = buildBookingUrl(lastBooking);
+  });
+
   if (appointmentForm) {
     appointmentForm.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -749,28 +789,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (!valid) return;
 
-      const clinicName = CLINIC_CONFIG?.clinicName || "Demo Dental Clinic";
-      const waNumber = CLINIC_CONFIG?.contact?.whatsappNumber || "917892489273";
-      const formattedDate = new Date(date + "T00:00:00").toLocaleDateString("en-IN", {
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-      });
-
-      const message = [
-        `Hello ${clinicName},`,
-        `I would like to request a dental appointment:`,
-        ``,
-        `• *Patient Name:* ${name}`,
-        `• *Phone:* ${phone}`,
-        `• *Treatment:* ${treatment}`,
-        `• *Preferred Date:* ${formattedDate}`,
-        `• *Preferred Time:* ${time}`,
-        ``,
-        `Please let me know slot availability. Thank you!`
-      ].join("\n");
-
-      const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+      lastBooking = { name, phone, treatment, date, time };
+      const whatsappUrl = buildBookingUrl(lastBooking);
 
       const handoffBox = document.getElementById("whatsappHandoffBox");
       const manualLink = document.getElementById("manualWhatsappLink");

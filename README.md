@@ -21,6 +21,7 @@ A high-converting, luxury healthcare landing page built with semantic HTML5, mod
 Open `config.js` and update `CLINIC_CONFIG`:
 - `clinicName`, `shortName`, `tagline`, `city`
 - `dentist.name`, `dentist.qualifications`, `dentist.registrationNo`, `dentist.bio`
+- `treatmentRates` (prices shown in the Treatment rates section)
 - `CLINIC_PHONE` (top of the file), `contact.email`, `contact.address`, `openingHours`
 - `contact.googleMapsEmbedUrl`, `contact.googleMapsDirectionsUrl`
 

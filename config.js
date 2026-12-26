@@ -73,6 +73,18 @@ const CLINIC_CONFIG = {
     description: "Experience personalized dental care, painless root canal treatments, implants, and cosmetic dentistry at Demo Dental Clinic in Hubballi."
   },
 
+  // Treatment rates (replace the blanks with real prices, e.g. "₹ 500")
+  treatmentRates: [
+    { name: "General Dentistry Consultation", price: "₹ ____" },
+    { name: "Root Canal Treatment", price: "₹ ____" },
+    { name: "Dental Implants", price: "₹ ____" },
+    { name: "Teeth Whitening", price: "₹ ____" },
+    { name: "Orthodontics & Braces", price: "₹ ____" },
+    { name: "Cosmetic Dentistry", price: "₹ ____" },
+    { name: "Pediatric Dentistry", price: "₹ ____" },
+    { name: "Dental Cleaning & Scaling", price: "₹ ____" }
+  ],
+
   // 9. High-Resolution Clinical Photography (Replace with local ./assets/ paths for production)
   images: {
     heroMain: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=85",
