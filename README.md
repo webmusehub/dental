@@ -1,4 +1,4 @@
-# Pearl Dental & Smile Care — WebMuseHub Dental Clinic Landing Page
+# Demo Dental Clinic — WebMuseHub Dental Clinic Landing Page
 
 A high-converting, luxury healthcare landing page built with semantic HTML5, modern CSS3, Vanilla JavaScript, GSAP + ScrollTrigger, Lenis, and Lucide Icons. Designed by **WebMuseHub** for dental clinics across Hubli–Dharwad, Karnataka.
 
@@ -20,7 +20,7 @@ A high-converting, luxury healthcare landing page built with semantic HTML5, mod
 Open `config.js` and update `CLINIC_CONFIG`:
 - `clinicName`, `shortName`, `tagline`, `city`
 - `dentist.name`, `dentist.qualifications`, `dentist.registrationNo`, `dentist.bio`
-- `contact.phoneDisplay`, `contact.phoneHref`, `contact.email`, `contact.address`, `openingHours`
+- `CLINIC_PHONE` (top of the file), `contact.email`, `contact.address`, `openingHours`
 - `contact.googleMapsEmbedUrl`, `contact.googleMapsDirectionsUrl`
 
 ## 3. Replacing Images
@@ -28,7 +28,7 @@ Open `config.js` and update `CLINIC_CONFIG`:
 2. Point `CLINIC_CONFIG.images` and `CLINIC_CONFIG.dentist.photo` in `config.js` to `./assets/<filename>.webp`.
 
 ## 4. Configuring WhatsApp Booking
-Set `contact.whatsappNumber` in `config.js` in international format without `+` or spaces (e.g., `"919845012345"`). Form submissions validate inputs, format a WhatsApp request message, open WhatsApp, and clearly explain that confirmation happens upon clinic reply.
+Set `CLINIC_PHONE` at the top of `config.js` in international format without `+` or spaces (e.g., `"919845012345"`). It is used for every Call and WhatsApp link. Form submissions validate inputs, format a WhatsApp request message, open WhatsApp, and clearly explain that confirmation happens upon clinic reply.
 
 ## 5. Updating Brand Colors
 Edit `CLINIC_CONFIG.colors` (`primary`, `secondary`, `accentSoft`, `surface`, `surfaceAlt`) in `config.js`.

@@ -1,5 +1,5 @@
 /**
- * Pearl Dental & Smile Care — Interactive & Animation Controller
+ * Demo Dental Clinic — Interactive & Animation Controller
  * Designed & Developed by WebMuseHub
  */
 
@@ -97,6 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
           (item, idx) => `
           <figure class="gallery-item reveal-up" tabindex="0" data-gallery-index="${idx}">
             <img src="${item.src}" alt="${item.caption}" loading="lazy" />
+            ${cfg.demoMode ? '<span class="sample-tag">Sample photo</span>' : ""}
             <figcaption class="gallery-overlay">
               <span class="gallery-cat">${item.category}</span>
               <span class="gallery-cap">${item.caption}</span>
@@ -133,6 +134,43 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   hydrateFromConfig();
+
+  // Live Open/Closed status, always calculated in India time (UTC+5:30, no daylight saving)
+  function getOpenStatus(now = new Date()) {
+    const { openDays, sessions } = CLINIC_CONFIG.openingHours;
+    const ist = new Date(now.getTime() + 330 * 60000);
+    const day = ist.getUTCDay();
+    const minutes = ist.getUTCHours() * 60 + ist.getUTCMinutes();
+    const toMinutes = (t) => {
+      const [h, m] = t.split(":").map(Number);
+      return h * 60 + m;
+    };
+    const format = (t) => {
+      const [h, m] = t.split(":").map(Number);
+      return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
+    };
+
+    if (!openDays.includes(day)) return "Closed • Sunday by appointment";
+
+    const current = sessions.find((s) => minutes >= toMinutes(s.open) && minutes < toMinutes(s.close));
+    if (current) return `Open Now • Until ${format(current.close)}`;
+
+    const next = sessions.find((s) => minutes < toMinutes(s.open));
+    if (next) return `Closed • Opens ${format(next.open)}`;
+
+    const opensTomorrow = openDays.includes((day + 1) % 7);
+    return `Closed • Opens ${opensTomorrow ? "tomorrow" : "Monday"} ${format(sessions[0].open)}`;
+  }
+
+  const openStatusEl = document.getElementById("openStatus");
+  if (openStatusEl && typeof CLINIC_CONFIG !== "undefined") {
+    const refreshOpenStatus = () => {
+      const status = getOpenStatus();
+      if (openStatusEl.textContent !== status) openStatusEl.textContent = status;
+    };
+    refreshOpenStatus();
+    setInterval(refreshOpenStatus, 15000);
+  }
 
   if (typeof lucide !== "undefined") {
     lucide.createIcons();
@@ -469,7 +507,7 @@ document.addEventListener("DOMContentLoaded", () => {
       closeModal(treatmentModal);
       if (treatmentSelect) {
         for (const opt of treatmentSelect.options) {
-          if (opt.value.toLowerCase().includes(data.title.toLowerCase().split(" ")[0])) {
+          if (opt.value.toLowerCase().includes(data.title.toLowerCase())) {
             treatmentSelect.value = opt.value;
             break;
           }
@@ -569,7 +607,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const item = galleryItems[activeGalleryIndex];
     lightboxImg.src = item.src;
     lightboxImg.alt = item.caption;
-    lightboxCaption.textContent = `${item.category} — ${item.caption}`;
+    lightboxCaption.textContent = `${CLINIC_CONFIG.demoMode ? "Sample photo • " : ""}${item.category} — ${item.caption}`;
   }
 
   function openLightbox(index) {
@@ -711,8 +749,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (!valid) return;
 
-      const clinicName = CLINIC_CONFIG?.clinicName || "Pearl Dental & Smile Care";
-      const waNumber = CLINIC_CONFIG?.contact?.whatsappNumber || "919845000000";
+      const clinicName = CLINIC_CONFIG?.clinicName || "Demo Dental Clinic";
+      const waNumber = CLINIC_CONFIG?.contact?.whatsappNumber || "917892489273";
       const formattedDate = new Date(date + "T00:00:00").toLocaleDateString("en-IN", {
         day: "numeric",
         month: "short",
