@@ -15,7 +15,7 @@
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
@@ -68,6 +68,12 @@
       </nav>
 
       <div class="nav-actions">
+        <select class="language-select" id="languageSelect" aria-label="Choose language" autocomplete="off">
+          <option value="en" lang="en">English</option>
+          <option value="kn" lang="kn">ಕನ್ನಡ</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="mr" lang="mr">मराठी</option>
+        </select>
         <a href="#appointment" class="btn btn-primary magnetic-btn">
           <span>Book Appointment</span>
           <i data-lucide="arrow-up-right" class="icon-sm"></i>
@@ -1115,6 +1121,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
   <script src="config.js" defer></script>
+  <script src="i18n.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

@@ -7,6 +7,7 @@ A high-converting, luxury healthcare landing page built with semantic HTML5, mod
 ├── index.html          # Semantic structure, interactive modals, booking form & SEO tags
 ├── style.css           # Responsive design system, glassmorphism, bento grid & animations
 ├── config.js           # Centralized 5-minute clinic rebranding & asset configuration
+├── i18n.js             # Kannada, Hindi & Marathi translations and language switching
 ├── script.js           # Hydration engine, GSAP choreography, sliders, lightbox & WhatsApp flow
 ├── assets/             # Local clinic media & custom emblem SVG
 └── README.md           # Setup, customization & deployment instructions
@@ -38,3 +39,6 @@ Deploy the project folder directly with **no build command** and output director
 
 ## 7. Disabling Demo Mode After Client Approval
 Set `demoMode: false` in `config.js` after replacing placeholder clinic/dentist details and verifying live assets. This hides the showcase banner and demo tags and switches `<meta name="robots">` from `noindex, nofollow` to `index, follow`.
+
+## 8. Languages
+The site is available in English, Kannada, Hindi and Marathi. Translations live in `i18n.js`, keyed by the English text: if you change English text anywhere, update its key there too, otherwise that text stays in English. Link directly to a language with `?lang=kn`, `?lang=hi` or `?lang=mr`.

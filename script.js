@@ -134,6 +134,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   hydrateFromConfig();
+  I18N.init();
 
   // Live Open/Closed status, always calculated in India time (UTC+5:30, no daylight saving)
   function getOpenStatus(now = new Date()) {
@@ -145,21 +146,18 @@ document.addEventListener("DOMContentLoaded", () => {
       const [h, m] = t.split(":").map(Number);
       return h * 60 + m;
     };
-    const format = (t) => {
-      const [h, m] = t.split(":").map(Number);
-      return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
-    };
+    const say = (text, time) => I18N.t(text, time ? { time: I18N.formatTime(time) } : {});
 
-    if (!openDays.includes(day)) return "Closed • Sunday by appointment";
+    if (!openDays.includes(day)) return say("Closed • Sunday by appointment");
 
     const current = sessions.find((s) => minutes >= toMinutes(s.open) && minutes < toMinutes(s.close));
-    if (current) return `Open Now • Until ${format(current.close)}`;
+    if (current) return say("Open Now • Until {time}", current.close);
 
     const next = sessions.find((s) => minutes < toMinutes(s.open));
-    if (next) return `Closed • Opens ${format(next.open)}`;
+    if (next) return say("Closed • Opens {time}", next.open);
 
     const opensTomorrow = openDays.includes((day + 1) % 7);
-    return `Closed • Opens ${opensTomorrow ? "tomorrow" : "Monday"} ${format(sessions[0].open)}`;
+    return say(opensTomorrow ? "Closed • Opens tomorrow {time}" : "Closed • Opens Monday {time}", sessions[0].open);
   }
 
   const openStatusEl = document.getElementById("openStatus");
@@ -170,6 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     refreshOpenStatus();
     setInterval(refreshOpenStatus, 15000);
+    document.addEventListener("languagechange", refreshOpenStatus);
   }
 
   if (typeof lucide !== "undefined") {
@@ -606,8 +605,9 @@ document.addEventListener("DOMContentLoaded", () => {
     activeGalleryIndex = (index + galleryItems.length) % galleryItems.length;
     const item = galleryItems[activeGalleryIndex];
     lightboxImg.src = item.src;
-    lightboxImg.alt = item.caption;
-    lightboxCaption.textContent = `${CLINIC_CONFIG.demoMode ? "Sample photo • " : ""}${item.category} — ${item.caption}`;
+    lightboxImg.alt = I18N.t(item.caption);
+    const samplePrefix = CLINIC_CONFIG.demoMode ? `${I18N.t("Sample photo")} • ` : "";
+    lightboxCaption.textContent = `${samplePrefix}${I18N.t(item.category)} — ${I18N.t(item.caption)}`;
   }
 
   function openLightbox(index) {
